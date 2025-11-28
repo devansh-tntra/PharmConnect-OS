@@ -1,0 +1,5 @@
+{
+  "name": "PharmConnect OS",
+  "description": "A comprehensive pharmacy operations dashboard automating inventory tracking, smart ordering, and delivery logistics. Integrates with PioneerRx data patterns to predict stock depletion and streamline supplier management.",
+  "requestFramePermissions": []
+}
